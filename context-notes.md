@@ -299,3 +299,9 @@
 - 2026-11-26 학교 id 정리(사용자 결정). 이화여대 `ehwa` → `ewha`, 서울여대 `seoulwaman` → `swu`(공식 도메인·aah-e.net id와 같음), 이화여대 표시 이름 `Ewha Womans University`. 운영 DB를 먼저 바꿨고(백업 `~/Documents/Workspace/db-backup/`), 엠블럼 파일도 새 id 이름으로 옮겼다. 예전 id 별칭은 두지 않는다. 서강대 `seogagn` 별칭과 `seogagn.png`도 지웠다. 그래서 `/plan/seogagn`, `/plan/ehwa`, `/plan/seoulwaman`은 모르는 학교로 보고 `/plan`으로 보낸다. 앞에 적은 RENAMED_SCHOOLS 내용은 이 결정으로 대체된다.
 - 2026-11-26 학교 페이지 화면 수정(사용자 피드백). (1) 큰 h1이 학교마다 바뀌어 페이지 전체가 움직였다. h1은 "Plan your study in Korea."로 고정하고, 학교 이름과 "tuition and costs"는 안내문(`PLAN_SCHOOL_LEAD`)에 넣는다. 검색 결과에 쓰이는 title·description은 학교별 그대로다. (2) 학교를 바꿀 때 `router.replace`로 학교 페이지를 이동하자 헤더·푸터·이미지까지 다시 그려져 화면 전체가 깜빡였다. 앞에 적은 "학교를 바꾸면 그 학교 페이지로 이동" 결정을 대체한다. 이제 주소는 `replaceState`로만 바꾸고(경로 포함, Next가 usePathname에 반영해 언어 전환도 새 경로를 따른다), 안내문은 PlanBuilder가 선택에 따라 그리며, 탭 제목은 `document.title`로 맞춘다. 서버 HTML에는 Suspense fallback의 빌더가 학교 안내문을 담는다.
 - 남은 움직임. 학교끼리 바꿀 때는 대부분 안내문 줄 수가 같다(측정 예외: de 데스크톱 4곳, it 데스크톱 3곳, es 모바일 1곳에서 한 줄 차이). `/plan`에서 처음 학교를 고를 때는 일반 안내문보다 한 줄 길어져 약 30px 내려간다.
+
+## 결제 안내 문구 정리 (2026-12-01)
+- 실제 프로세스(사용자 확인): 첫 등록은 학비·등록비·기숙사비·aah! 수수료를 확인서 금액대로 한 번에 우리에게 송금하고, 우리가 학교·기숙사에 대신 낸다. 이후 한국에서 연장하는 학기는 학생이 학교에 원화로 직접 낸다.
+- 그래서 `FAQ_A11`, `PLAN_ESTIMATE_NOTE`, `COMPARE_PRICE_NOTE`에서 "한국에서 낸다", "최종 금액이 조금 낮을 수 있다"를 뺐다. 정확한 금액은 확인서에 있다고 안내하고, 직접 내는 연장분만 "환율에 따라 바뀔 수 있다"고 적는다(낮아질 수 있다가 아님). 11-23에 남겨 둔 "아직 남은 문구" 중 FAQ 부분은 이걸로 정리됐다.
+- FAQ 4·10번과 `FEE_SVC_PAYMENT`(학비 대리 납부)는 실제 프로세스와 맞아 그대로 둔다.
+- 확인서 명칭은 약관과 맞춘다(de Anmeldebestätigung, fr confirmation de candidature, es confirmación de solicitud, it conferma della domanda).

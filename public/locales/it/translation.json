@@ -346,7 +346,7 @@
   "COMPARE_SHORT_BEST": "Prima esperienza, principianti, chi studia in vacanza",
   "COMPARE_LONG_BEST": "Fluenza, obiettivi professionali, preparazione all'università coreana",
   "COMPARE_ROW_PRICE": "Prezzo",
-  "COMPARE_PRICE_NOTE": "Prezzi stimati, convertiti dallo JPY al tasso di cambio attuale. Variano in base alla scuola e al programma e, per le variazioni del cambio e i costi pagati in Corea, <b>l'importo finale può essere leggermente inferiore</b>. Voli esclusi.",
+  "COMPARE_PRICE_NOTE": "Prezzi stimati, convertiti dallo JPY al tasso di cambio attuale. Variano in base alla scuola e al programma e <b>l'importo esatto è indicato nella conferma della domanda</b>. Voli esclusi.",
 
   "***** INCLUDED *****": "",
   "INCLUDED_TITLE": "Pensiamo a tutto noi.",
@@ -400,7 +400,7 @@
 
   "***** PRICE ESTIMATE *****": "",
   "PRICE_ESTIMATE_NOTE": "Stima · può variare con il cambio e i costi locali",
-  "PLAN_ESTIMATE_NOTE": "Gli importi sono convertiti al tasso di cambio attuale e alcuni costi si pagano in Corea, quindi <b>l'importo finale può essere leggermente inferiore</b>.",
+  "PLAN_ESTIMATE_NOTE": "Stima al tasso di cambio di oggi. <b>L'importo esatto è indicato nella conferma della domanda</b> e lo paghi con un unico bonifico prima che presentiamo l'iscrizione alla scuola.",
 
   "***** AAH FEE SERVICES *****": "",
   "FEE_GROUP_BEFORE": "Prima della partenza",
@@ -435,7 +435,7 @@
 
 
   "FAQ_Q11": "Quanto costa e come si paga?",
-  "FAQ_A11": "La tariffa «aah! servizio e contratto» si paga come acconto alla firma del contratto con noi: 450 € per il programma a lungo termine e 350 € per quello a breve termine, una sola volta per iscrizione. Comprende l'iscrizione, la comunicazione con la scuola, il pagamento della retta, la prenotazione dell'alloggio e l'assistenza in Corea. I costi della scuola (iscrizione, retta e studentato) si pagano in Corea. La retta dipende dalla scuola e dalla durata del soggiorno. Il pianificatore mostra una stima per ogni scuola: gli importi sono convertiti al tasso di cambio attuale, quindi l'importo finale può essere leggermente inferiore.",
+  "FAQ_A11": "Per la prima iscrizione paghi tutto con un unico bonifico a noi: iscrizione e retta della scuola, lo studentato se lo prenoti e la tariffa «aah! servizio e contratto» (450 € per il programma a lungo termine, 350 € per quello a breve termine, una sola volta per iscrizione). Poi paghiamo noi la scuola e lo studentato per te. Il pianificatore mostra una stima al tasso di cambio di oggi; l'importo esatto è indicato nella conferma della domanda. Se in seguito prolunghi il corso in Corea, paghi direttamente la scuola in won coreani, quindi l'importo nella tua valuta può cambiare con il tasso di cambio.",
 
   "***** COOKIE *****": "",
   "COOKIE_DECLINE": "Rifiuta",

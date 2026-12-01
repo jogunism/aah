@@ -346,7 +346,7 @@
   "COMPARE_SHORT_BEST": "First-timers, beginners, holiday learners",
   "COMPARE_LONG_BEST": "Fluency, career goals, Korean university prep",
   "COMPARE_ROW_PRICE": "Price",
-  "COMPARE_PRICE_NOTE": "Estimated prices, converted from JPY at the current exchange rate. Prices vary by school and program, and because of exchange-rate changes and fees paid locally in Korea, <b>the final amount may be slightly lower</b>. Flights not included.",
+  "COMPARE_PRICE_NOTE": "Estimated prices, converted from JPY at the current exchange rate. Prices vary by school and program, and <b>your exact amount is in your application confirmation</b>. Flights not included.",
 
   "***** INCLUDED *****": "",
   "INCLUDED_TITLE": "Everything taken care of.",
@@ -400,7 +400,7 @@
 
   "***** PRICE ESTIMATE *****": "",
   "PRICE_ESTIMATE_NOTE": "Estimate · may vary with exchange rates and local fees",
-  "PLAN_ESTIMATE_NOTE": "Amounts are converted at the current exchange rate and some fees are paid locally in Korea, so <b>the final amount may be slightly lower</b>.",
+  "PLAN_ESTIMATE_NOTE": "Estimate at today's exchange rate. <b>Your exact amount is in your application confirmation</b>, and you pay it in one transfer before we apply to the school.",
 
   "***** AAH FEE SERVICES *****": "",
   "FEE_GROUP_BEFORE": "Before you leave",
@@ -435,7 +435,7 @@
 
 
   "FAQ_Q11": "How much does it cost, and how do I pay?",
-  "FAQ_A11": "You pay the aah! service & contract fee as a deposit when you sign your contract with us: €450 for the long-term program and €350 for the short-term program, charged once per application. It covers the application, communication with the school, tuition payment, accommodation booking and support in Korea. The school costs (registration fee, tuition and dormitory) are paid in Korea. Tuition depends on the school and the length of your stay. The plan builder shows an estimate for each school: amounts are converted at the current exchange rate, so the final amount may be slightly lower.",
+  "FAQ_A11": "For your first enrolment, you pay everything in one bank transfer to us: the school's registration fee and tuition, the dormitory if you book one, and the aah! service & contract fee (€450 for the long-term program, €350 for the short-term program, once per application). We then pay the school and the dormitory for you. The plan builder shows an estimate at today's exchange rate; your exact amount is in your application confirmation. If you later extend your course in Korea, you pay the school directly in Korean won, so the amount in your currency can change with the exchange rate.",
 
   "***** COOKIE *****": "",
   "COOKIE_DECLINE": "Decline",

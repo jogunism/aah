@@ -346,7 +346,7 @@
   "COMPARE_SHORT_BEST": "Primera visita, principiantes, estudiar en vacaciones",
   "COMPARE_LONG_BEST": "Fluidez, objetivos profesionales, preparación para la universidad coreana",
   "COMPARE_ROW_PRICE": "Precio",
-  "COMPARE_PRICE_NOTE": "Precios estimados, convertidos desde JPY al tipo de cambio actual. Varían según el centro y el programa y, por los cambios en el tipo de cambio y las tasas que se pagan en Corea, <b>el importe final puede ser ligeramente inferior</b>. Vuelos no incluidos.",
+  "COMPARE_PRICE_NOTE": "Precios estimados, convertidos desde JPY al tipo de cambio actual. Varían según el centro y el programa, y <b>el importe exacto figura en tu confirmación de solicitud</b>. Vuelos no incluidos.",
 
   "***** INCLUDED *****": "",
   "INCLUDED_TITLE": "Nos encargamos de todo.",
@@ -400,7 +400,7 @@
 
   "***** PRICE ESTIMATE *****": "",
   "PRICE_ESTIMATE_NOTE": "Estimación · puede variar según el tipo de cambio y las tasas locales",
-  "PLAN_ESTIMATE_NOTE": "Los importes se convierten al tipo de cambio actual y algunas tasas se pagan en Corea, por lo que <b>el importe final puede ser ligeramente inferior</b>.",
+  "PLAN_ESTIMATE_NOTE": "Estimación al tipo de cambio de hoy. <b>El importe exacto figura en tu confirmación de solicitud</b> y lo pagas en una sola transferencia antes de que presentemos tu solicitud al centro.",
 
   "***** AAH FEE SERVICES *****": "",
   "FEE_GROUP_BEFORE": "Antes de viajar",
@@ -435,7 +435,7 @@
 
 
   "FAQ_Q11": "¿Cuánto cuesta y cómo se paga?",
-  "FAQ_A11": "La tarifa «aah! servicio y contrato» se paga como depósito al firmar el contrato con nosotros: 450 € para el programa de larga duración y 350 € para el de corta duración, una sola vez por solicitud. Incluye la solicitud, la comunicación con el centro, el pago de la matrícula, la reserva del alojamiento y la asistencia en Corea. Los costes del centro (inscripción, matrícula y residencia) se pagan en Corea. La matrícula depende del centro y de la duración de la estancia. El planificador muestra una estimación para cada centro: los importes se convierten al tipo de cambio actual, por lo que el importe final puede ser ligeramente inferior.",
+  "FAQ_A11": "En tu primera inscripción pagas todo en una sola transferencia a nosotros: la inscripción y la matrícula del centro, la residencia si reservas una y la tarifa «aah! servicio y contrato» (450 € para el programa de larga duración, 350 € para el de corta duración, una sola vez por solicitud). Después nosotros pagamos al centro y a la residencia por ti. El planificador muestra una estimación al tipo de cambio de hoy; el importe exacto figura en tu confirmación de solicitud. Si más adelante amplías el curso en Corea, pagas directamente al centro en wones coreanos, así que el importe en tu moneda puede cambiar según el tipo de cambio.",
 
   "***** COOKIE *****": "",
   "COOKIE_DECLINE": "Rechazar",

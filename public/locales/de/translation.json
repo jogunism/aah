@@ -345,7 +345,7 @@
   "COMPARE_SHORT_BEST": "Erstbesucher, Anfänger, Lernen in den Ferien",
   "COMPARE_LONG_BEST": "Fließend sprechen, Berufsziele, Vorbereitung auf ein Studium in Korea",
   "COMPARE_ROW_PRICE": "Preis",
-  "COMPARE_PRICE_NOTE": "Geschätzte Preise, zum aktuellen Wechselkurs aus JPY umgerechnet. Die Preise variieren je nach Schule und Programm; wegen Wechselkursschwankungen und vor Ort in Korea gezahlter Gebühren <b>kann der Endbetrag etwas niedriger ausfallen</b>. Flüge nicht inklusive.",
+  "COMPARE_PRICE_NOTE": "Geschätzte Preise, zum aktuellen Wechselkurs aus JPY umgerechnet. Die Preise variieren je nach Schule und Programm; <b>den genauen Betrag finden Sie in Ihrer Anmeldebestätigung</b>. Flüge nicht inklusive.",
 
   "***** INCLUDED *****": "",
   "INCLUDED_TITLE": "Um alles ist gesorgt.",
@@ -399,7 +399,7 @@
 
   "***** PRICE ESTIMATE *****": "",
   "PRICE_ESTIMATE_NOTE": "Schätzung · abhängig von Wechselkurs und Gebühren vor Ort",
-  "PLAN_ESTIMATE_NOTE": "Die Beträge werden zum aktuellen Wechselkurs umgerechnet und einige Gebühren werden vor Ort in Korea bezahlt, daher <b>kann der Endbetrag etwas niedriger ausfallen</b>.",
+  "PLAN_ESTIMATE_NOTE": "Schätzung zum heutigen Wechselkurs. <b>Den genauen Betrag finden Sie in Ihrer Anmeldebestätigung</b>; Sie zahlen ihn in einer Überweisung, bevor wir Sie bei der Schule anmelden.",
 
   "***** AAH FEE SERVICES *****": "",
   "FEE_GROUP_BEFORE": "Vor der Abreise",
@@ -434,7 +434,7 @@
 
 
   "FAQ_Q11": "Was kostet es und wie bezahle ich?",
-  "FAQ_A11": "Die Gebühr „aah! Service & Vertrag“ zahlen Sie als Anzahlung, wenn Sie den Vertrag mit uns abschließen: 450 € für das Langzeit-Programm und 350 € für das Kurzzeit-Programm, einmal pro Anmeldung. Sie umfasst die Bewerbung, die Kommunikation mit der Schule, die Zahlung der Studiengebühren, die Buchung der Unterkunft und die Betreuung in Korea. Die Kosten der Schule (Anmeldegebühr, Studiengebühr und Wohnheim) zahlen Sie in Korea. Die Studiengebühr hängt von der Schule und der Dauer Ihres Aufenthalts ab. Der Studienplaner zeigt für jede Schule eine Schätzung: Die Beträge werden zum aktuellen Wechselkurs umgerechnet, daher kann der Endbetrag etwas niedriger ausfallen.",
+  "FAQ_A11": "Für Ihre erste Einschreibung zahlen Sie alles in einer Überweisung an uns: Anmelde- und Studiengebühr der Schule, das Wohnheim, falls Sie eines buchen, und die Gebühr „aah! Service & Vertrag“ (450 € für das Langzeit-Programm, 350 € für das Kurzzeit-Programm, einmal pro Anmeldung). Wir bezahlen dann die Schule und das Wohnheim für Sie. Der Studienplaner zeigt eine Schätzung zum heutigen Wechselkurs; den genauen Betrag finden Sie in Ihrer Anmeldebestätigung. Wenn Sie Ihren Kurs später in Korea verlängern, zahlen Sie direkt bei der Schule in koreanischen Won, daher kann sich der Betrag in Ihrer Währung mit dem Wechselkurs ändern.",
 
   "***** COOKIE *****": "",
   "COOKIE_DECLINE": "Ablehnen",
